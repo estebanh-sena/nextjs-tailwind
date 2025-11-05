@@ -6,14 +6,14 @@
 
 ## 📚 Tabla de Contenido
 
-| Nº  | Tema                                     | Descripción                                                               | Archivo                   |
-| --- | ---------------------------------------- | ------------------------------------------------------------------------- | ------------------------- |
-| 1   | **Revisión del Proyecto (Semana 2)**     | Verificación de estructura, props y navegación con App Router.            | [`Tema 1`](./topic_1.md)) |
-| 2   | **Filosofía de Tailwind CSS v4**         | Introducción a la mentalidad _utility-first_ y al nuevo sistema `@theme`. | [`Tema 2`](./topic_2.md)  |
-| 3   | **Diseño Responsive Paso a Paso**        | Implementación de layouts adaptativos con breakpoints, flex y grid.       | [`Tema 3`](./topic_3.md)  |
-| 4   | **Creación de Componentes UI**           | Integración de shadcn/ui y construcción de componentes reutilizables.     | [`Tema 4`](./topic_4.md)  |
-| 5   | **Accesibilidad y Estructura Semántica** | Mejores prácticas para crear interfaces inclusivas y accesibles.          | [`Tema 5`](./topic_5.md)  |
-| 6   | **Buenas Prácticas Visuales**            | Coherencia de diseño, paleta de color, tipografía y accesibilidad visual. | [`Tema 6`](./topic_6.md)  |
+| Nº  | Tema                                     | Descripción                                                               | Archivo                          |
+| --- | ---------------------------------------- | ------------------------------------------------------------------------- | -------------------------------- |
+| 1   | **Revisión del Proyecto (Semana 2)**     | Verificación de estructura, props y navegación con App Router.            | [`Tema 1`](./guides/topic_1.md)) |
+| 2   | **Filosofía de Tailwind CSS v4**         | Introducción a la mentalidad _utility-first_ y al nuevo sistema `@theme`. | [`Tema 2`](./guides/topic_2.md)  |
+| 3   | **Diseño Responsive Paso a Paso**        | Implementación de layouts adaptativos con breakpoints, flex y grid.       | [`Tema 3`](./guides/topic_3.md)  |
+| 4   | **Creación de Componentes UI**           | Integración de shadcn/ui y construcción de componentes reutilizables.     | [`Tema 4`](./guides/topic_4.md)  |
+| 5   | **Accesibilidad y Estructura Semántica** | Mejores prácticas para crear interfaces inclusivas y accesibles.          | [`Tema 5`](./guides/topic_5.md)  |
+| 6   | **Buenas Prácticas Visuales**            | Coherencia de diseño, paleta de color, tipografía y accesibilidad visual. | [`Tema 6`](./guides/topic_6.md)  |
 
 ---
 
